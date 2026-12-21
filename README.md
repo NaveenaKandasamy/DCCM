@@ -159,7 +159,7 @@ The analysis generates:
 `Cognate_DCCM.tif`
 
 This figure represents the dynamic cross-correlation pattern of the cognate protein during the molecular dynamics trajectory.
-![Cognate Protein DCCM](DCCM.png)
+![Cognate Protein DCCM](DCCM%20cognate.png)
 ## References
 
 1. Grant BJ, Rodrigues APC, ElSawy KM, McCammon JA, Caves LSD. Bio3d: an R package for the comparative analysis of protein structures. *Bioinformatics*. 2006;22(21):2695–2696.
